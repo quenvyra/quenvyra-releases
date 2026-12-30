@@ -8,7 +8,7 @@ Embeddable customer support widgets for Shopify and Hydrogen storefronts, backed
 
 Before embedding the widgets, obtain a Quenvyra license and start the Quenvyra API.
 
-1. **Get a license:** Visit [quenvyra.app](https://quenvyra.app).
+1. **Request a license Key:** Visit [quenvyra.app](https://quenvyra.app).
 2. **Pull the API image:**
 
 ```bash
