@@ -1,0 +1,13 @@
+{
+  "name": "quenvyra-releases",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Public Quenvyra widget docs and frontend demo",
+  "scripts": {
+    "install:frontend": "npm install --prefix client/admin",
+    "build": "npm run build --prefix client/admin && node scripts/publish-demo.mjs",
+    "preview": "npm run preview --prefix client/admin -- --host 127.0.0.1 --port 4173",
+    "dev": "npm run dev --prefix client/admin -- --host 127.0.0.1 --port 5173",
+    "demo": "npm run build && npm run preview"
+  }
+}

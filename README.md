@@ -2,6 +2,51 @@
 
 Embeddable customer support widgets for Shopify and Hydrogen storefronts, backed by a Quenvyra API server. Each feature is its own React component, so you can place it on a different page.
 
+This repository also contains the Quenvyra frontend demo. The demo installs `@quenvyra/shopify-chat-widget` from npm and builds the admin console against that package.
+
+---
+
+## Frontend demo
+
+The demo is a static npm build of the React console. It depends on the published widget package, not the widget source. After GitHub Pages is enabled for this repository, it is served from `docs/`.
+
+Live demo (once Pages is on): [https://quenvyra.github.io/quenvyra-releases/](https://quenvyra.github.io/quenvyra-releases/)
+
+The UI loads without a backend. Sign-in and widget calls need a running Quenvyra API. By default the demo talks to `http://localhost:8000`. To point it at another API, edit `docs/config.js` (or `client/admin/public/config.js` before rebuilding) and add that page origin to the API `CORS_ORIGINS` list.
+
+### Run locally
+
+```bash
+npm run install:frontend
+npm run build
+npm run preview
+```
+
+Then open `http://127.0.0.1:4173`. For live reload while editing:
+
+```bash
+npm run install:frontend
+npm run dev
+```
+
+Then open `http://127.0.0.1:5173`.
+
+### Rebuild the GitHub demo
+
+```bash
+npm run install:frontend
+npm run build
+```
+
+That writes the production files to `docs/`, including `index.html`, `config.js`, and the hashed assets.
+
+The demo is pinned to `@quenvyra/shopify-chat-widget@0.2.11`. To move to a later published version:
+
+```bash
+npm install @quenvyra/shopify-chat-widget@<version> --prefix client/admin
+npm run build
+```
+
 ---
 
 ## Quick Start & Licensing
