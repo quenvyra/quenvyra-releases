@@ -1,0 +1,23 @@
+{
+  "name": "qenvyra-frontend",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test:auth": "node --test checks/*.test.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@quenvyra/shopify-chat-widget": "0.2.11",
+    "@supabase/supabase-js": "2.121.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
